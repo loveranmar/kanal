@@ -1,11 +1,9 @@
-<h1 align="center">Kanal</h1>
-
 <p align="center">
-  <strong>A clean, fast IPTV player for iPhone. Paste a playlist and start watching.</strong>
+  <img src="assets/readme/showcase.png" alt="Kanal on iPhone: Home, Live TV, a series page and the player" width="100%" />
 </p>
 
 <p align="center">
-  <img src="assets/readme/banner.png" alt="Kanal" width="800" />
+  <sub>Screens show sample content. Kanal does not provide any channels.</sub>
 </p>
 
 ---
@@ -23,10 +21,6 @@ Kanal turns an M3U playlist or Xtream account into a streaming app that feels na
 - **Plays MKV in-app** — Files iOS can't open are rewrapped to MP4 on the fly and played by the system decoder. No second app needed
 - **Resilient playback** — Prefers HLS for Xtream live streams, retries busy or single-connection providers, and falls back from HD to SD
 - **My library** — Favourites, watch history and multiple playlists, cached on device
-
-<!-- TODO: Add screenshots -->
-<!-- ![Home](assets/readme/home.png) -->
-<!-- ![Live TV](assets/readme/live.png) -->
 
 ## How Playback Works
 
